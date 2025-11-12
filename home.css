@@ -1,0 +1,29 @@
+body{
+    background-color:rgb(202, 211, 220)
+}
+#main
+{
+    background-color: rgb(235, 217, 217);
+}
+#head{
+    text-align:center;
+    text-shadow:3px 3px 3px;
+    color: rgb(227, 222, 236);
+}
+.navi li
+{
+    float: left;
+    padding: 15px;
+    background-color: grey;
+    width:29%;
+    
+    
+}
+.navi a{
+    padding: 15px;
+   display: block;
+   color: white;
+   text-align: center;
+   text-decoration: none;
+    
+}

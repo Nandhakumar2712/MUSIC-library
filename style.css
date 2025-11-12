@@ -1,0 +1,122 @@
+body{
+    background-color: rgb(202, 211, 220);
+    margin: 0px;
+
+}
+h2{
+    color: aliceblue;
+    font-weight: bold ;
+    display: inline-block;
+}
+h2 p{
+    display: none;
+}
+h1{
+    text-shadow: 3px 3px 3px;
+}
+h2:hover p{
+    color: blueviolet;
+    display:block;
+}
+#end:hover{
+    color: brown;
+    font-size:1.7em ;
+}
+.page a{ 
+    color: black;
+    text-decoration: none;
+    padding: 8px 15px;
+    display: inline-block;
+    
+}
+.page{
+    text-align: center;
+}
+
+.page a.active{
+    background-color:chartreuse;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.page a:hover:not(active){
+    background-color:grey;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+.drop a{
+    text-decoration: none;
+    padding: 5px;
+    display:block;
+    
+}
+.drop a:visited
+{
+    color:rgb(238, 235, 235);
+}
+.drop button{
+    padding: 8px 13px;
+    background-color: black;
+    text-decoration: none;
+    color: white;
+}
+
+.drop .content{
+    background-color: grey;
+    position: absolute;
+    min-width: 70px;
+    display: none;
+    box-shadow: 2px 2px 5px;
+    text-decoration: none;
+}
+
+.drop:hover .content{
+    display: block;
+}
+.drop{
+    display: inline-block;
+    position: fixed;
+    right: 0%;
+}
+
+.navbar{
+    background-color: rgb(102, 101, 101);
+   
+   
+}
+.navbar .list
+{
+     list-style-type: none;
+      overflow: hidden;
+}
+
+.navbar a{
+   padding: 15px;
+   display: block;
+   color: white;
+   text-align: center;
+   text-decoration: none;
+   
+}
+.navbar a:visited{
+    color: white;
+}
+.navbar li{
+    float:left;
+}
+
+.navbar a:hover{
+    background-color: rgb(20, 20, 20);
+}
+
+form{
+    font-size: 20px;
+    text-align: right;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+#search{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
